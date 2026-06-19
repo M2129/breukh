@@ -1,0 +1,202 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "FatmataDev",
+      "email": "fatmata@odcsenegal.sn",
+      "password": "fatmata123",
+      "role": "Développeuse",
+      "avatar": "FD",
+      "avatarColor": "#4F46E5",
+      "coverImage": null,
+      "bio": "Apprenante en Développement Web Mobile à Orange Digital Center Sénégal.",
+      "location": "Dakar, Sénégal",
+      "followers": 8400,
+      "following": 452,
+      "settings": {
+        "profilePublic": true,
+        "dataSharing": false,
+        "darkMode": false,
+        "fontSize": "md",
+        "notifications": {
+          "emailDirectMessages": true,
+          "emailNewMentions": true,
+          "emailProductUpdates": false,
+          "pushLikes": true,
+          "pushComments": true,
+          "pushFriendActivity": true
+        }
+      },
+      "twoFactor": {
+        "enabled": false,
+        "method": null,
+        "secretKey": "JBSW Y3DP EHPK 3PXP",
+        "backupCodes": [
+          "8823-1492",
+          "4401-9238",
+          "1922-3810",
+          "5500-2183",
+          "3312-8821",
+          "6672-0012",
+          "9910-4456",
+          "2100-7723"
+        ],
+        "activatedAt": null
+      }
+    },
+    {
+      "id": "u2",
+      "name": "Coach Aly",
+      "email": "aly@odc.sn",
+      "password": "aly123",
+      "role": "Formateur ODC",
+      "avatar": "CA",
+      "avatarColor": "#0EA5E9",
+      "coverImage": null,
+      "bio": "Formateur en développement web chez Sonatel Academy.",
+      "location": "Dakar, Sénégal",
+      "followers": 1200,
+      "following": 80,
+      "settings": {
+        "profilePublic": true,
+        "dataSharing": false,
+        "darkMode": false,
+        "fontSize": "md",
+        "notifications": {
+          "emailDirectMessages": true,
+          "emailNewMentions": true,
+          "emailProductUpdates": false,
+          "pushLikes": true,
+          "pushComments": true,
+          "pushFriendActivity": true
+        }
+      },
+      "twoFactor": {
+        "enabled": false,
+        "method": null,
+        "secretKey": "KZTW Q4PB FRSL 9MNX",
+        "backupCodes": [
+          "1120-4471",
+          "8832-1209",
+          "4456-7723",
+          "9901-3382",
+          "2230-5541",
+          "6671-9912",
+          "3340-8821",
+          "7762-1190"
+        ],
+        "activatedAt": null
+      }
+    },
+    {
+      "id": "u3",
+      "name": "Coach Wane",
+      "email": "wane@odc.sn",
+      "password": "wane123",
+      "role": "Formateur ODC",
+      "avatar": "CW",
+      "avatarColor": "#10B981",
+      "coverImage": null,
+      "bio": "Formateur en développement web chez Sonatel Academy.",
+      "location": "Dakar, Sénégal",
+      "followers": 980,
+      "following": 64,
+      "settings": {
+        "profilePublic": true,
+        "dataSharing": false,
+        "darkMode": false,
+        "fontSize": "md",
+        "notifications": {
+          "emailDirectMessages": true,
+          "emailNewMentions": true,
+          "emailProductUpdates": false,
+          "pushLikes": true,
+          "pushComments": true,
+          "pushFriendActivity": true
+        }
+      },
+      "twoFactor": {
+        "enabled": false,
+        "method": null,
+        "secretKey": "QPLW M2RT VXKD 7BHJ",
+        "backupCodes": [
+          "5512-3340",
+          "8871-2209",
+          "1145-7762",
+          "4490-3381",
+          "6623-5510",
+          "2271-9912",
+          "3340-8829",
+          "9912-1170"
+        ],
+        "activatedAt": null
+      }
+    },
+    {
+      "id": "u1781853945323",
+      "name": "Pape Mamadou Seck Dieye",
+      "email": "pdieye09@gmail.com",
+      "password": "9ZTWGP9LqG4TFew",
+      "role": "Membre",
+      "avatar": "PA",
+      "avatarColor": "#10B981"
+    }
+  ],
+  "posts": [
+    {
+      "id": "p1",
+      "authorId": "u1",
+      "content": "Je viens de terminer mon projet #JavaScript à ODC ! Tellement fière du résultat. Merci à tous ceux qui m'ont soutenue. La prochaine étape: React🚀 #DevWeb #UIUX #ODCSenegal",
+      "image": null,
+      "likes": [
+        "u2",
+        "u3"
+      ],
+      "comments": [
+        {
+          "id": "c1",
+          "authorId": "u2",
+          "text": "Félicitations ! Tu as bien travaillé 👏",
+          "createdAt": "2024-12-10T09:00:00Z"
+        },
+        {
+          "id": "c2",
+          "authorId": "u3",
+          "text": "Super projet, continue comme ça !",
+          "createdAt": "2024-12-10T09:30:00Z"
+        }
+      ],
+      "shares": 8,
+      "createdAt": "2024-12-10T08:00:00Z"
+    },
+    {
+      "id": "p2",
+      "authorId": "u2",
+      "content": "Nouvelle session #HTML #CSS démarre lundi ! Inscrivez-vous vite, places limitées. #ODCDakar #Formation",
+      "image": null,
+      "likes": [
+        "u1"
+      ],
+      "comments": [],
+      "shares": 3,
+      "createdAt": "2024-12-09T14:00:00Z"
+    }
+  ],
+  "trends": [
+    {
+      "category": "TECHNOLOGY • TRENDING",
+      "tag": "#Web3Sustainability",
+      "posts": "2.4k Posts"
+    },
+    {
+      "category": "DESIGN • TRENDING",
+      "tag": "Glassmorphism",
+      "posts": "13.1k Posts"
+    },
+    {
+      "category": "BUSINESS • NEWS",
+      "tag": "Remote Culture 2.0",
+      "posts": "5.6k Posts"
+    }
+  ]
+}
